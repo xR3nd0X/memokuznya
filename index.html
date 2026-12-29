@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Монтаж коротких видео · Мемокузня</title>
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><a class="brand" href="./"><img alt="" width="34" height="34" src="icon.png">Мемокузня</a>
+<nav aria-label="Информация о проекте"><a href="terms.html">Условия использования</a><a href="privacy.html">Конфиденциальность</a></nav></header>
+<main class="home"><section class="hero"><div>
+<span class="kicker">Монтаж коротких видео</span>
+<h1>Мемокузня</h1>
+<p>Настольная студия для тех, кто собирает шутку по кадрам. Выберите реплику, оставьте время на реакцию и проверьте, где лучше закончить ролик.</p>
+<a class="button" href="#timing">Попробовать таймлайн</a></div>
+<div class="art" aria-hidden="true"><div class="frame"><i></i><i></i><i></i><i></i></div><img src="icon.png" alt=""><div class="ticks"></div></div></section>
+<section id="timing"><span class="kicker">Интерактивный пример</span>
+<h2>Когда обрезать реакцию?</h2>
+<p>В примере герой смотрит в камеру на 10,73 секунде. Затем начинается новая фраза. Передвиньте конец ролика и посмотрите, сколько времени осталось на взгляд.</p>
+<div class="editor"><div class="top"><b>Первый стрим</b><output id="end" for="cut">13,17 с</output></div>
+<div class="track" aria-hidden="true"><span>Завязка</span><span>Поворот</span><span>Взгляд</span><span>Речь</span></div>
+<label for="cut">Конец ролика</label><input id="cut" type="range" min="0" max="15" step="0.01" value="13.17">
+<div class="scale"><span>0 с</span><span>5 с</span><span>10 с</span><span>15 с</span></div>
+<p id="note" role="status"></p><button id="reset" type="button">Вернуть исходный монтаж</button></div>
+<p class="aside">Это иллюстрация монтажа. Цифры на шкале показывают время, а не статистику зрителей. Всё работает в браузере.</p></section>
+<section class="guide"><span class="kicker">Как работает студия</span><h2>От склейки до разбора</h2>
+<article><h3>Монтаж на компьютере</h3><p>Автор собирает вертикальное видео из своих материалов. Перед экспортом студия проверяет длину, частоту кадров и синхронизацию звука.</p></article>
+<article><h3>Черновик в TikTok</h3><p>В тестовой интеграции автор подключает свой аккаунт и выбирает проверенный MP4. При наличии разрешения файл можно передать во входящие TikTok. Автор завершает публикацию в TikTok.</p></article>
+<article><h3>Результаты ролика</h3><p>Студия сопоставляет версию монтажа со счётчиками публикации. Автор может добавить данные об удержании вручную и проверить, на какую склейку приходится спад.</p></article>
+<p class="aside">Настольная версия находится в закрытом тестировании. На этом сайте доступен пример таймлайна. Подключать аккаунт для него не нужно.</p></section><script src="timing.js"></script></main>
+<footer><span>Мемокузня · Студия для Windows</span><a href="https://www.tiktok.com/@memokuznya" rel="noreferrer">Связаться с @memokuznya</a></footer>
+</body></html>

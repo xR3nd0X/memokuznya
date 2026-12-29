@@ -1,0 +1,50 @@
+@font-face{font-family:Manrope;src:url(manrope-cyrillic.woff2);unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(manrope-latin.woff2);font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--accent:#d2ff69;--iris:#b69aff;--line:#393744;--soft:#c7c5d3}
+body{margin:0 auto;padding:0 6vw;max-width:1390px;background:#111016;color:#faf9ff;font:500 1.08rem/1.65 Manrope,Arial,sans-serif}
+header,footer,.top,.scale,.brand,nav{display:flex;align-items:center;justify-content:space-between;gap:1.3rem;flex-wrap:wrap}
+header{padding:1.6rem 0;border-bottom:1px solid var(--line)}
+footer{color:var(--soft);border-top:1px solid var(--line);margin-top:5rem;padding:2rem 0 3rem}
+a{color:var(--iris);text-underline-offset:.24em}
+a:hover{color:var(--accent)}
+.brand{font-weight:800;font-size:1.25rem;gap:.7rem;letter-spacing:-.04em}
+header a{color:inherit;text-decoration:none}
+nav,footer,.aside{font-size:.94rem}
+nav,.aside{color:var(--soft)}
+h1,h2,h3,p{margin:0 0 1.3rem}
+h1,h2,h3{font-weight:800;line-height:1.1;letter-spacing:-.046em}
+h1{font-size:clamp(3rem,7.7vw,7.3rem);margin:.9rem 0 1.5rem}
+h2{font-size:clamp(2rem,4vw,3.8rem);margin-top:1rem}
+h3{font-size:1.4rem}
+p{color:var(--soft);max-width:68ch}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:4%;padding:clamp(3rem,7vw,7rem) 0}
+.hero p{font-size:clamp(1.05rem,1.52vw,1.4rem);max-width:44ch}
+.kicker{color:var(--accent);font-weight:700;font-size:1rem}
+.button,button{display:inline-block;text-decoration:none;color:#141318;border:none;font:800 1rem Manrope,Arial,sans-serif;cursor:pointer;background:var(--accent);padding:1rem 1.4rem;border-radius:.8rem;margin-top:.7rem}
+.button:hover,button:hover{background:#e5ffac;color:#15151b}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:1.15;background:radial-gradient(ellipse,#44346c88,transparent 71%);isolation:isolate}
+.art img{width:63%;transform:rotate(-9deg);filter:drop-shadow(0 22px 0 #644e9b) drop-shadow(0 23px 34px #06060b88)}
+.frame{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.frame i{width:2.1rem;height:2.1rem;border:solid #8f889d;border-width:2px 0 0 2px}
+.frame i:nth-child(even){justify-self:end;transform:scaleX(-1)}
+.frame i:nth-child(3){align-self:end;transform:scaleY(-1)}
+.frame i:last-child{align-self:end;transform:scale(-1)}
+.ticks{position:absolute;bottom:0;height:12px;width:62%;background:repeating-linear-gradient(90deg,#7e798e 0 1px,transparent 1px 5%)}
+#timing,.guide{border-top:1px solid var(--line);padding:4rem 0;scroll-margin-top:1rem}
+.editor{background:#201f2b;border:1px solid var(--line);padding:clamp(1rem,3vw,2.4rem);border-radius:1.2rem;margin:2rem 0 1rem}
+output,.scale{font-variant-numeric:tabular-nums;color:var(--accent)}
+.track{--pos:87.8%;position:relative;display:flex;gap:2px;margin:1.6rem 0;isolation:isolate}
+.track span{background:var(--iris);display:grid;place-items:center;height:4.7rem;color:#17151e;border-radius:.45rem;font-weight:800;font-size:clamp(.76rem,1.3vw,1rem)}
+.track span:nth-child(1){flex:5.733}.track span:nth-child(2){flex:4.997;background:#dfcfff}.track span:nth-child(3){flex:2.44;background:var(--accent)}.track span:nth-child(4){flex:1.83;background:#ffab97}
+.track:after{content:"";position:absolute;inset:-.4rem 0 -.4rem var(--pos);border-left:3px solid white;background:#13121cc2}
+input{display:block;width:100%;margin:.65rem 0;accent-color:var(--accent);cursor:pointer}
+.scale,label{font-size:.94rem;color:var(--soft)}
+#note{margin:1.5rem 0 .4rem;color:white}
+button{color:var(--accent);background:#33313f;font-size:.95rem;padding:.8rem 1rem}
+.guide{padding-bottom:0}
+article{display:grid;grid-template-columns:1fr 1.7fr;gap:1rem;border-top:1px solid var(--line);padding:1.5rem 0}
+.document{max-width:770px;margin:4rem auto;overflow-wrap:anywhere}
+.document h1{font-size:clamp(2rem,4.2vw,3.5rem);margin:2rem 0}
+.document h2{font-size:1.6rem;margin-top:2.4rem}
+@media(max-width:740px){body{padding:0 5vw}nav{gap:.65rem 1rem;font-size:.9rem}.hero,article{display:block}.art{width:80%;margin:3.2rem auto 1.2rem}.hero h1{font-size:11.5vw}#timing,.guide{padding-top:2.6rem}.track span{font-size:.76rem}.track span:nth-child(4){font-size:.7rem}.document h1{font-size:7.6vw}footer{margin-top:3rem}.document{margin-top:2.5rem}}
